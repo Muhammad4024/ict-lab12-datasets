@@ -1,0 +1,16 @@
+Dept_ID,Department,School,Established,Faculty_Count,PhD_Faculty,Students_Enrolled,Annual_Budget_PKR_M,Research_Papers_2025,Graduation_Rate_Pct
+D001,Electrical Engineering,SEECS,2012,48,35,1056,337.9,117,78.2
+D002,Computer Science,SEECS,1999,41,31,1025,350.6,241,88.8
+D003,Software Engineering,SEECS,2012,53,40,954,425.1,114,80.9
+D004,Mechanical Engineering,SMME,2009,31,25,558,147.8,195,92.7
+D005,Civil Engineering,SCEE,2016,61,51,1464,371.4,35,92.8
+D006,Environmental Engineering,SCEE,1998,60,34,1560,698.0,133,80.0
+D007,Chemical Engineering,SCME,2008,45,29,900,336.9,61,95.6
+D008,Materials Engineering,SCME,1996,21,15,546,145.6,175,85.5
+D009,Mathematics,SNS,2006,56,42,1400,501.5,184,91.1
+D010,Physics,SNS,2012,30,19,900,394.4,241,90.4
+D011,Business Administration,NBS,1994,61,38,1342,425.5,115,87.2
+D012,Economics,S3H,2007,69,42,2070,675.2,239,85.7
+D013,Architecture,SADA,1998,51,40,918,237.5,72,91.9
+D014,Biotechnology,ASAB,2008,24,15,720,191.2,90,78.7
+D015,Artificial Intelligence,SEECS,2002,35,26,875,345.8,151,86.3
