@@ -1,0 +1,201 @@
+Patient_ID,Name,Age,Gender,Blood_Type,Department,Diagnosis,Admission_Date,Discharge_Date,Length_of_Stay,Doctor,Room_Type,Bill_PKR,Insurance,Outcome
+P0001,Amna Raza,59,Male,AB-,Orthopedics,Back Pain,2025-05-25,2025-06-02,8,Dr. Hira Malik,ICU,241600,Yes,Under Observation
+P0002,Ali Hussain,50,Male,B-,Cardiology,Coronary Artery Disease,2025-06-24,2025-06-27,3,Dr. Fatima Butt,Semi-Private,50289,Yes,Recovered
+P0003,Maryam Hussain,13,Female,AB-,Pediatrics,Gastroenteritis,2025-05-24,2025-06-04,11,Dr. Hira Qureshi,General Ward,106084,Yes,Recovered
+P0004,Usman Qureshi,21,Female,A+,General Medicine,Dengue,2025-05-23,2025-05-29,6,Dr. Ali Khan,ICU,169896,No,Recovered
+P0005,Iqra Iqbal,41,Female,A+,Orthopedics,Arthritis,2025-08-11,2025-08-19,8,Dr. Noor Iqbal,General Ward,54080,No,Improved
+P0006,Fahad Malik,60,Male,B+,General Medicine,Diabetes,2025-07-08,2025-07-19,11,Dr. Ayesha Ahmed,ICU,413732,Yes,Improved
+P0007,Omar Hussain,28,Female,A-,Neurology,Migraine,2025-06-30,2025-07-04,4,Dr. Iqra Iqbal,Private,88588,Yes,Recovered
+P0008,Hamza Ahmed,6,Female,O+,Pediatrics,Gastroenteritis,2025-02-12,2025-02-23,11,Dr. Zainab Sheikh,Private,237468,Yes,Recovered
+P0009,Mahnoor Butt,72,Female,B-,Neurology,Epilepsy,2025-09-06,2025-09-09,3,Dr. Fatima Raza,General Ward,18189,No,Recovered
+P0010,Talha Butt,71,Male,AB-,Orthopedics,Arthritis,2025-06-01,2025-06-05,4,Dr. Mahnoor Hussain,Semi-Private,51494,No,Recovered
+P0011,Talha Chaudhry,45,Male,A-,Cardiology,Coronary Artery Disease,2025-07-28,2025-08-06,9,Dr. Fahad Qureshi,ICU,319284,Yes,Recovered
+P0012,Hamza Chaudhry,62,Male,B+,Neurology,Epilepsy,2025-11-20,2025-11-25,5,Dr. Amna Khan,Semi-Private,76120,No,Recovered
+P0013,Hamza Malik,52,Female,A+,ENT,Otitis,2025-07-19,2025-08-02,14,Dr. Mahnoor Sheikh,Private,315100,No,Improved
+P0014,Amna Sheikh,6,Female,B+,Pediatrics,Fever,2025-07-28,2025-08-10,13,Dr. Usman Qureshi,ICU,358696,No,Recovered
+P0015,Sana Raza,61,Male,O+,Cardiology,Hypertension,2025-06-06,2025-06-19,13,Dr. Ali Malik,Semi-Private,158080,Yes,Recovered
+P0016,Iqra Khan,4,Male,O-,Pediatrics,Gastroenteritis,2025-04-05,2025-04-18,13,Dr. Amna Hussain,Private,238368,No,Recovered
+P0017,Sana Chaudhry,32,Female,AB+,Cardiology,Arrhythmia,2025-07-21,2025-07-30,9,Dr. Talha Khan,ICU,298116,Yes,Under Observation
+P0018,Iqra Sheikh,62,Female,A-,Neurology,Migraine,2025-02-22,2025-03-08,14,Dr. Hira Khan,ICU,442288,Yes,Recovered
+P0019,Fahad Iqbal,17,Male,B-,Cardiology,Coronary Artery Disease,2025-05-08,2025-05-09,1,Dr. Amna Raza,General Ward,9775,No,Recovered
+P0020,Mahnoor Butt,56,Male,O-,General Medicine,Diabetes,2025-05-04,2025-05-11,7,Dr. Sana Ahmed,General Ward,69839,Yes,Improved
+P0021,Noor Butt,41,Female,O-,Cardiology,Arrhythmia,2025-04-28,2025-04-30,2,Dr. Mahnoor Sheikh,ICU,79784,No,Recovered
+P0022,Maryam Butt,84,Female,O+,General Medicine,Dengue,2025-11-14,2025-11-20,6,Dr. Fahad Malik,General Ward,62586,No,Improved
+P0023,Fahad Chaudhry,6,Male,O-,Pediatrics,Gastroenteritis,2025-08-03,2025-08-05,2,Dr. Hamza Iqbal,General Ward,21456,No,Recovered
+P0024,Bilal Malik,6,Female,B-,Pediatrics,Asthma,2025-07-01,2025-07-07,6,Dr. Mahnoor Butt,ICU,212784,Yes,Recovered
+P0025,Talha Butt,11,Male,A-,Pediatrics,Asthma,2025-11-25,2025-12-02,7,Dr. Zainab Chaudhry,General Ward,47194,No,Recovered
+P0026,Usman Raza,45,Female,A-,Neurology,Stroke,2025-05-25,2025-05-27,2,Dr. Usman Iqbal,Semi-Private,23996,No,Improved
+P0027,Hassan Chaudhry,8,Female,O-,Pediatrics,Asthma,2025-03-09,2025-03-17,8,Dr. Usman Raza,ICU,346720,No,Recovered
+P0028,Hamza Khan,59,Male,O+,ENT,Tonsillitis,2025-07-01,2025-07-08,7,Dr. Sana Chaudhry,Private,121648,No,Improved
+P0029,Hamza Khan,49,Female,A-,Orthopedics,Back Pain,2025-08-05,2025-08-12,7,Dr. Sana Raza,General Ward,51086,Yes,Recovered
+P0030,Mahnoor Ahmed,64,Male,B+,General Medicine,Diabetes,2025-09-20,2025-09-28,8,Dr. Saad Hussain,Private,155520,No,Improved
+P0031,Omar Khan,42,Female,A-,Orthopedics,Arthritis,2025-10-10,2025-10-12,2,Dr. Mahnoor Hussain,Semi-Private,24057,Yes,Recovered
+P0032,Bilal Ahmed,79,Female,AB+,Cardiology,Coronary Artery Disease,2025-07-16,2025-07-22,6,Dr. Ali Hussain,ICU,217224,No,Referred
+P0033,Sana Raza,58,Female,AB+,Cardiology,Arrhythmia,2025-02-07,2025-02-16,9,Dr. Talha Sheikh,Private,222350,Yes,Improved
+P0034,Sana Butt,21,Male,A-,ENT,Sinusitis,2025-05-27,2025-06-07,11,Dr. Fatima Malik,Private,172233,Yes,Recovered
+P0035,Maryam Sheikh,84,Male,B+,General Medicine,Typhoid,2025-03-27,2025-03-30,3,Dr. Hassan Iqbal,Private,70077,No,Improved
+P0036,Noor Raza,13,Male,A+,Pediatrics,Gastroenteritis,2025-01-06,2025-01-11,5,Dr. Hira Butt,ICU,167920,Yes,Improved
+P0037,Fahad Qureshi,7,Male,O+,Pediatrics,Gastroenteritis,2025-07-02,2025-07-08,6,Dr. Iqra Butt,General Ward,42846,Yes,Under Observation
+P0038,Bilal Iqbal,85,Male,AB+,Orthopedics,Back Pain,2025-04-15,2025-04-17,2,Dr. Ahmed Qureshi,General Ward,12736,No,Recovered
+P0039,Amna Raza,6,Male,A-,Pediatrics,Fever,2025-06-22,2025-06-23,1,Dr. Amna Chaudhry,Private,17623,Yes,Improved
+P0040,Usman Malik,84,Male,AB-,Neurology,Stroke,2025-07-19,2025-07-31,12,Dr. Hassan Malik,Private,199843,Yes,Improved
+P0041,Ahmed Chaudhry,38,Female,A-,Orthopedics,Arthritis,2025-05-12,2025-05-22,10,Dr. Saad Raza,General Ward,73830,Yes,Improved
+P0042,Ahmed Iqbal,26,Male,A+,Orthopedics,Fracture,2025-10-05,2025-10-17,12,Dr. Amna Chaudhry,Semi-Private,137184,Yes,Under Observation
+P0043,Omar Hussain,45,Male,O+,Neurology,Epilepsy,2025-03-18,2025-03-26,8,Dr. Bilal Sheikh,Semi-Private,93888,No,Under Observation
+P0044,Hassan Hussain,19,Male,B-,General Medicine,Dengue,2025-08-07,2025-08-17,10,Dr. Noor Hussain,General Ward,74980,Yes,Improved
+P0045,Saad Qureshi,17,Male,A-,Cardiology,Arrhythmia,2025-03-04,2025-03-16,12,Dr. Iqra Ahmed,Semi-Private,195494,Yes,Improved
+P0046,Ali Malik,36,Male,A-,Cardiology,Hypertension,2025-07-27,2025-07-28,1,Dr. Omar Butt,Private,19572,No,Improved
+P0047,Noor Sheikh,37,Female,O+,Cardiology,Arrhythmia,2025-08-13,2025-08-23,10,Dr. Fatima Ahmed,General Ward,86840,No,Recovered
+P0048,Ali Ahmed,5,Male,AB+,Pediatrics,Fever,2025-09-03,2025-09-11,8,Dr. Zainab Raza,Private,184108,No,Improved
+P0049,Mahnoor Chaudhry,65,Male,AB-,Neurology,Epilepsy,2025-02-04,2025-02-06,2,Dr. Iqra Qureshi,Semi-Private,25388,Yes,Recovered
+P0050,Zainab Malik,56,Male,AB+,Orthopedics,Fracture,2025-09-10,2025-09-17,7,Dr. Bilal Iqbal,Private,146076,No,Recovered
+P0051,Ahmed Butt,51,Male,A-,Neurology,Epilepsy,2025-07-01,2025-07-03,2,Dr. Noor Raza,Private,39268,Yes,Recovered
+P0052,Maryam Qureshi,42,Male,A+,Orthopedics,Back Pain,2025-11-13,2025-11-27,14,Dr. Hamza Khan,General Ward,126308,Yes,Recovered
+P0053,Bilal Hussain,71,Female,AB-,Orthopedics,Fracture,2025-11-15,2025-11-17,2,Dr. Hamza Malik,General Ward,20146,No,Recovered
+P0054,Ayesha Khan,35,Female,A+,Orthopedics,Fracture,2025-06-06,2025-06-14,8,Dr. Talha Raza,General Ward,68736,Yes,Under Observation
+P0055,Bilal Butt,85,Male,A+,Orthopedics,Arthritis,2025-08-04,2025-08-15,11,Dr. Fatima Khan,ICU,434104,No,Improved
+P0056,Noor Iqbal,55,Male,AB-,General Medicine,Typhoid,2025-09-28,2025-10-06,8,Dr. Hamza Raza,ICU,345760,Yes,Under Observation
+P0057,Omar Hussain,3,Male,B-,Pediatrics,Fever,2025-04-30,2025-05-13,13,Dr. Zainab Iqbal,ICU,321360,Yes,Recovered
+P0058,Noor Malik,70,Male,O-,ENT,Otitis,2025-04-25,2025-05-05,10,Dr. Amna Butt,ICU,296320,No,Under Observation
+P0059,Mahnoor Qureshi,85,Female,O+,Cardiology,Arrhythmia,2025-02-22,2025-03-08,14,Dr. Ahmed Chaudhry,Semi-Private,213964,Yes,Improved
+P0060,Iqra Hussain,31,Male,B+,Cardiology,Hypertension,2025-11-24,2025-12-05,11,Dr. Iqra Khan,General Ward,68376,Yes,Recovered
+P0061,Ayesha Malik,19,Female,A+,Neurology,Migraine,2025-11-10,2025-11-18,8,Dr. Saad Ahmed,ICU,262624,No,Recovered
+P0062,Fatima Malik,66,Male,AB-,Orthopedics,Back Pain,2025-04-17,2025-04-23,6,Dr. Hassan Raza,Semi-Private,70099,Yes,Recovered
+P0063,Hira Ahmed,34,Female,AB-,Cardiology,Coronary Artery Disease,2025-08-10,2025-08-23,13,Dr. Noor Khan,ICU,406328,Yes,Recovered
+P0064,Sana Khan,73,Male,B-,Neurology,Stroke,2025-03-02,2025-03-13,11,Dr. Talha Sheikh,Private,185486,Yes,Recovered
+P0065,Sana Raza,19,Male,A+,Neurology,Migraine,2025-09-21,2025-10-02,11,Dr. Mahnoor Chaudhry,Private,288552,No,Recovered
+P0066,Zainab Qureshi,2,Female,B+,Pediatrics,Fever,2025-11-21,2025-12-04,13,Dr. Amna Butt,General Ward,137982,Yes,Under Observation
+P0067,Maryam Iqbal,74,Female,O-,Cardiology,Hypertension,2025-07-05,2025-07-11,6,Dr. Maryam Qureshi,ICU,236904,Yes,Under Observation
+P0068,Bilal Raza,54,Male,B-,Neurology,Stroke,2025-11-18,2025-11-30,12,Dr. Hamza Iqbal,Semi-Private,181075,Yes,Recovered
+P0069,Iqra Malik,28,Male,O-,Cardiology,Arrhythmia,2025-05-18,2025-05-25,7,Dr. Usman Sheikh,ICU,207844,Yes,Referred
+P0070,Hassan Qureshi,47,Female,B+,General Medicine,Typhoid,2025-05-16,2025-05-21,5,Dr. Hamza Hussain,Private,91464,Yes,Recovered
+P0071,Hassan Chaudhry,57,Male,O-,General Medicine,Typhoid,2025-01-06,2025-01-07,1,Dr. Mahnoor Iqbal,General Ward,6977,No,Recovered
+P0072,Noor Chaudhry,80,Female,O-,Orthopedics,Arthritis,2025-08-07,2025-08-19,12,Dr. Hassan Qureshi,ICU,424800,Yes,Recovered
+P0073,Iqra Hussain,51,Male,AB+,Orthopedics,Back Pain,2025-08-17,2025-08-18,1,Dr. Iqra Butt,Private,17572,Yes,Under Observation
+P0074,Maryam Malik,56,Female,O+,General Medicine,Dengue,2025-02-16,2025-02-25,9,Dr. Noor Khan,ICU,241560,Yes,Improved
+P0075,Usman Sheikh,79,Female,O+,Neurology,Epilepsy,2025-05-12,2025-05-24,12,Dr. Hira Iqbal,General Ward,93612,Yes,Improved
+P0076,Hassan Ahmed,57,Female,AB-,ENT,Otitis,2025-10-14,2025-10-16,2,Dr. Ayesha Hussain,Semi-Private,22704,No,Recovered
+P0077,Maryam Hussain,65,Female,O+,Neurology,Stroke,2025-04-26,2025-05-10,14,Dr. Mahnoor Sheikh,Semi-Private,182896,Yes,Under Observation
+P0078,Usman Ahmed,67,Male,O+,ENT,Sinusitis,2025-07-19,2025-07-25,6,Dr. Zainab Hussain,General Ward,47208,Yes,Recovered
+P0079,Iqra Khan,45,Female,A+,Neurology,Epilepsy,2025-10-10,2025-10-24,14,Dr. Hira Iqbal,Private,253310,Yes,Recovered
+P0080,Hira Sheikh,56,Female,AB-,General Medicine,Diabetes,2025-01-24,2025-02-04,11,Dr. Mahnoor Chaudhry,General Ward,105083,No,Recovered
+P0081,Saad Hussain,83,Female,B+,Cardiology,Arrhythmia,2025-08-13,2025-08-26,13,Dr. Iqra Butt,Private,317990,Yes,Improved
+P0082,Omar Hussain,63,Female,B-,Cardiology,Hypertension,2025-10-14,2025-10-18,4,Dr. Mahnoor Qureshi,General Ward,29168,Yes,Recovered
+P0083,Ali Ahmed,24,Female,O-,General Medicine,Dengue,2025-03-10,2025-03-15,5,Dr. Fahad Iqbal,ICU,161000,Yes,Referred
+P0084,Talha Ahmed,48,Female,O-,Orthopedics,Back Pain,2025-11-03,2025-11-12,9,Dr. Fahad Malik,ICU,311040,No,Recovered
+P0085,Iqra Qureshi,20,Male,A+,ENT,Tonsillitis,2025-09-30,2025-10-11,11,Dr. Fahad Ahmed,ICU,393316,No,Referred
+P0086,Iqra Butt,22,Female,AB+,ENT,Sinusitis,2025-05-30,2025-06-10,11,Dr. Saad Qureshi,Semi-Private,155548,Yes,Recovered
+P0087,Ali Butt,83,Female,A+,General Medicine,Diabetes,2025-09-11,2025-09-13,2,Dr. Talha Chaudhry,General Ward,12046,No,Improved
+P0088,Amna Malik,58,Female,O-,Orthopedics,Arthritis,2025-10-21,2025-10-23,2,Dr. Saad Butt,Semi-Private,23721,No,Recovered
+P0089,Saad Khan,30,Male,O+,Orthopedics,Arthritis,2025-04-30,2025-05-02,2,Dr. Hassan Raza,Private,33206,No,Recovered
+P0090,Fatima Raza,7,Female,O+,Pediatrics,Gastroenteritis,2025-01-25,2025-01-28,3,Dr. Hamza Iqbal,Private,54619,No,Recovered
+P0091,Ayesha Ahmed,62,Male,AB-,Orthopedics,Back Pain,2025-01-27,2025-02-03,7,Dr. Amna Qureshi,General Ward,74312,No,Under Observation
+P0092,Maryam Ahmed,48,Male,B-,General Medicine,Dengue,2025-04-30,2025-05-09,9,Dr. Zainab Hussain,Private,186408,No,Recovered
+P0093,Amna Butt,65,Male,AB-,Cardiology,Arrhythmia,2025-03-08,2025-03-18,10,Dr. Saad Malik,General Ward,71440,No,Improved
+P0094,Ahmed Qureshi,39,Male,A-,Neurology,Migraine,2025-11-19,2025-11-29,10,Dr. Iqra Qureshi,Semi-Private,158528,Yes,Recovered
+P0095,Ahmed Butt,81,Female,O+,Cardiology,Coronary Artery Disease,2025-01-09,2025-01-23,14,Dr. Mahnoor Raza,Semi-Private,171068,Yes,Under Observation
+P0096,Zainab Hussain,55,Male,AB+,Neurology,Epilepsy,2025-02-26,2025-03-01,3,Dr. Saad Malik,ICU,119052,Yes,Recovered
+P0097,Usman Qureshi,33,Female,AB-,Cardiology,Hypertension,2025-01-26,2025-02-06,11,Dr. Omar Qureshi,Private,268620,Yes,Improved
+P0098,Zainab Ahmed,11,Female,A-,Pediatrics,Asthma,2025-02-25,2025-02-26,1,Dr. Saad Qureshi,Private,17186,No,Referred
+P0099,Hassan Malik,55,Male,O-,General Medicine,Diabetes,2025-05-24,2025-06-02,9,Dr. Maryam Raza,Semi-Private,144590,Yes,Recovered
+P0100,Mahnoor Ahmed,22,Male,AB+,ENT,Sinusitis,2025-11-27,2025-12-05,8,Dr. Fatima Khan,Private,199430,Yes,Recovered
+P0101,Hassan Hussain,22,Male,AB+,Orthopedics,Back Pain,2025-02-14,2025-02-22,8,Dr. Fatima Malik,Semi-Private,91891,No,Recovered
+P0102,Hira Sheikh,24,Female,B+,Cardiology,Hypertension,2025-10-01,2025-10-04,3,Dr. Ali Raza,Private,56664,No,Improved
+P0103,Iqra Hussain,51,Male,O-,Orthopedics,Back Pain,2025-02-15,2025-02-21,6,Dr. Talha Chaudhry,General Ward,39300,No,Under Observation
+P0104,Fatima Qureshi,49,Male,A-,Cardiology,Coronary Artery Disease,2025-05-16,2025-05-22,6,Dr. Sana Iqbal,ICU,204216,No,Recovered
+P0105,Noor Chaudhry,2,Female,B+,Pediatrics,Fever,2025-03-25,2025-04-03,9,Dr. Mahnoor Khan,General Ward,69453,Yes,Recovered
+P0106,Mahnoor Hussain,52,Male,B+,Neurology,Migraine,2025-09-27,2025-10-04,7,Dr. Fahad Khan,Private,175912,No,Improved
+P0107,Bilal Hussain,77,Female,O-,General Medicine,Typhoid,2025-02-13,2025-02-16,3,Dr. Ahmed Iqbal,Semi-Private,39744,No,Recovered
+P0108,Ahmed Iqbal,4,Male,O-,Pediatrics,Gastroenteritis,2025-08-07,2025-08-18,11,Dr. Talha Chaudhry,Private,192165,No,Recovered
+P0109,Fahad Hussain,32,Male,A+,Cardiology,Coronary Artery Disease,2025-11-09,2025-11-12,3,Dr. Ali Sheikh,General Ward,26667,Yes,Recovered
+P0110,Ahmed Ahmed,55,Female,B+,Orthopedics,Arthritis,2025-05-28,2025-05-31,3,Dr. Usman Malik,General Ward,18801,No,Recovered
+P0111,Mahnoor Qureshi,42,Male,O-,Neurology,Migraine,2025-07-26,2025-08-05,10,Dr. Sana Malik,ICU,253640,Yes,Recovered
+P0112,Amna Malik,41,Male,O+,Cardiology,Hypertension,2025-09-29,2025-10-05,6,Dr. Noor Qureshi,Private,121737,Yes,Recovered
+P0113,Omar Malik,12,Male,AB-,Pediatrics,Asthma,2025-08-12,2025-08-17,5,Dr. Usman Qureshi,Private,110964,Yes,Improved
+P0114,Omar Hussain,69,Male,AB+,Cardiology,Hypertension,2025-07-04,2025-07-14,10,Dr. Saad Hussain,ICU,344560,No,Recovered
+P0115,Amna Ahmed,69,Male,B-,Orthopedics,Fracture,2025-02-25,2025-03-07,10,Dr. Talha Qureshi,General Ward,81680,No,Improved
+P0116,Ayesha Chaudhry,27,Male,O-,ENT,Tonsillitis,2025-01-08,2025-01-12,4,Dr. Talha Butt,Semi-Private,52473,No,Improved
+P0117,Bilal Iqbal,3,Female,O-,Pediatrics,Asthma,2025-04-24,2025-05-01,7,Dr. Maryam Malik,General Ward,55202,No,Recovered
+P0118,Noor Chaudhry,47,Female,A-,Cardiology,Hypertension,2025-06-30,2025-07-14,14,Dr. Hira Raza,Semi-Private,162131,Yes,Recovered
+P0119,Iqra Ahmed,39,Male,AB-,General Medicine,Typhoid,2025-04-06,2025-04-12,6,Dr. Amna Ahmed,Semi-Private,62179,No,Recovered
+P0120,Usman Raza,83,Female,A+,General Medicine,Diabetes,2025-05-25,2025-05-26,1,Dr. Zainab Butt,Semi-Private,14433,Yes,Improved
+P0121,Amna Qureshi,76,Male,A+,Cardiology,Coronary Artery Disease,2025-08-15,2025-08-29,14,Dr. Mahnoor Sheikh,Private,246153,No,Recovered
+P0122,Iqra Chaudhry,71,Female,A+,Cardiology,Arrhythmia,2025-10-14,2025-10-24,10,Dr. Fahad Hussain,ICU,316240,No,Recovered
+P0123,Fatima Malik,84,Male,AB+,General Medicine,Typhoid,2025-04-04,2025-04-05,1,Dr. Fatima Raza,General Ward,8131,No,Recovered
+P0124,Mahnoor Sheikh,80,Male,B+,Cardiology,Coronary Artery Disease,2025-06-26,2025-06-30,4,Dr. Bilal Malik,ICU,152480,Yes,Recovered
+P0125,Bilal Raza,36,Male,B-,Neurology,Migraine,2025-10-30,2025-11-02,3,Dr. Omar Malik,ICU,131784,Yes,Referred
+P0126,Amna Sheikh,41,Female,B+,Neurology,Stroke,2025-10-09,2025-10-12,3,Dr. Iqra Sheikh,ICU,129300,Yes,Recovered
+P0127,Omar Sheikh,45,Male,A-,Cardiology,Arrhythmia,2025-06-20,2025-06-22,2,Dr. Omar Hussain,Private,30432,Yes,Recovered
+P0128,Talha Qureshi,80,Female,O-,Orthopedics,Fracture,2025-04-04,2025-04-11,7,Dr. Fatima Hussain,Private,179860,No,Recovered
+P0129,Maryam Chaudhry,57,Male,A+,Cardiology,Hypertension,2025-08-28,2025-08-30,2,Dr. Sana Raza,Private,41544,No,Recovered
+P0130,Saad Sheikh,64,Male,A-,ENT,Sinusitis,2025-02-22,2025-03-08,14,Dr. Omar Butt,Semi-Private,187420,No,Under Observation
+P0131,Ahmed Qureshi,7,Male,O-,Pediatrics,Gastroenteritis,2025-03-29,2025-04-02,4,Dr. Noor Malik,Semi-Private,49587,Yes,Recovered
+P0132,Maryam Khan,42,Male,O+,ENT,Otitis,2025-05-11,2025-05-22,11,Dr. Hassan Hussain,Private,276566,Yes,Recovered
+P0133,Sana Khan,43,Male,A-,ENT,Tonsillitis,2025-09-20,2025-09-30,10,Dr. Zainab Chaudhry,General Ward,61140,No,Recovered
+P0134,Fahad Sheikh,83,Female,A+,General Medicine,Dengue,2025-06-09,2025-06-23,14,Dr. Ali Hussain,ICU,592480,Yes,Recovered
+P0135,Saad Iqbal,52,Male,A-,Cardiology,Hypertension,2025-10-20,2025-11-02,13,Dr. Ayesha Chaudhry,Semi-Private,205857,No,Under Observation
+P0136,Hamza Raza,76,Female,O+,Cardiology,Coronary Artery Disease,2025-02-22,2025-03-08,14,Dr. Talha Butt,General Ward,126056,No,Recovered
+P0137,Omar Malik,78,Female,O+,ENT,Sinusitis,2025-09-11,2025-09-14,3,Dr. Zainab Khan,ICU,126096,Yes,Improved
+P0138,Amna Chaudhry,79,Male,O+,Cardiology,Hypertension,2025-02-12,2025-02-16,4,Dr. Ahmed Ahmed,Semi-Private,39692,No,Under Observation
+P0139,Ali Iqbal,51,Male,O+,Orthopedics,Fracture,2025-02-12,2025-02-25,13,Dr. Bilal Qureshi,Semi-Private,182748,Yes,Recovered
+P0140,Bilal Raza,4,Male,A+,Pediatrics,Gastroenteritis,2025-03-27,2025-03-28,1,Dr. Zainab Butt,Semi-Private,14411,Yes,Recovered
+P0141,Omar Iqbal,4,Female,AB+,Pediatrics,Fever,2025-04-07,2025-04-14,7,Dr. Usman Hussain,General Ward,71141,No,Improved
+P0142,Fatima Ahmed,78,Male,B+,General Medicine,Dengue,2025-02-06,2025-02-08,2,Dr. Omar Iqbal,Semi-Private,23689,Yes,Recovered
+P0143,Zainab Hussain,24,Female,B-,General Medicine,Dengue,2025-08-05,2025-08-15,10,Dr. Fahad Malik,Private,195120,Yes,Referred
+P0144,Hassan Raza,4,Male,A-,Pediatrics,Asthma,2025-03-29,2025-03-31,2,Dr. Saad Malik,Private,47865,No,Improved
+P0145,Noor Khan,83,Female,O+,Cardiology,Arrhythmia,2025-06-14,2025-06-26,12,Dr. Fatima Sheikh,Private,293558,No,Recovered
+P0146,Saad Iqbal,49,Male,B-,Cardiology,Arrhythmia,2025-01-03,2025-01-07,4,Dr. Saad Malik,Private,83971,Yes,Improved
+P0147,Ahmed Ahmed,14,Female,AB+,Pediatrics,Asthma,2025-09-15,2025-09-24,9,Dr. Sana Malik,ICU,243648,Yes,Recovered
+P0148,Hamza Qureshi,61,Female,AB-,ENT,Sinusitis,2025-04-19,2025-04-28,9,Dr. Hassan Butt,General Ward,64233,Yes,Recovered
+P0149,Usman Sheikh,54,Female,B-,General Medicine,Dengue,2025-06-22,2025-07-01,9,Dr. Zainab Ahmed,Private,146059,No,Recovered
+P0150,Mahnoor Khan,52,Female,O-,General Medicine,Dengue,2025-11-24,2025-12-02,8,Dr. Noor Butt,Private,143232,No,Recovered
+P0151,Hamza Khan,61,Female,O-,Cardiology,Arrhythmia,2025-06-09,2025-06-23,14,Dr. Ali Qureshi,Semi-Private,241920,No,Improved
+P0152,Sana Chaudhry,5,Male,O+,Pediatrics,Gastroenteritis,2025-06-01,2025-06-07,6,Dr. Zainab Iqbal,General Ward,60996,Yes,Recovered
+P0153,Maryam Malik,59,Female,O-,ENT,Otitis,2025-08-31,2025-09-14,14,Dr. Zainab Raza,ICU,612976,No,Improved
+P0154,Sana Chaudhry,5,Female,B-,Pediatrics,Fever,2025-09-23,2025-09-27,4,Dr. Maryam Khan,Semi-Private,51660,Yes,Improved
+P0155,Hamza Malik,59,Female,A+,ENT,Tonsillitis,2025-07-29,2025-08-03,5,Dr. Zainab Raza,General Ward,36670,No,Recovered
+P0156,Fahad Ahmed,16,Male,O-,Neurology,Epilepsy,2025-02-26,2025-03-08,10,Dr. Fahad Butt,ICU,412960,No,Improved
+P0157,Maryam Chaudhry,82,Male,A+,Orthopedics,Arthritis,2025-01-22,2025-01-27,5,Dr. Sana Hussain,Private,90876,Yes,Recovered
+P0158,Omar Sheikh,29,Female,A-,General Medicine,Dengue,2025-09-23,2025-09-25,2,Dr. Talha Chaudhry,Private,30936,No,Recovered
+P0159,Maryam Ahmed,30,Male,B-,Neurology,Epilepsy,2025-05-15,2025-05-20,5,Dr. Bilal Malik,Semi-Private,77672,Yes,Recovered
+P0160,Ayesha Hussain,34,Female,A-,Neurology,Stroke,2025-06-27,2025-07-09,12,Dr. Fahad Qureshi,ICU,387648,No,Recovered
+P0161,Ayesha Qureshi,64,Male,B-,Cardiology,Hypertension,2025-05-19,2025-05-28,9,Dr. Usman Raza,Semi-Private,120499,No,Referred
+P0162,Bilal Chaudhry,10,Male,B+,Pediatrics,Fever,2025-08-17,2025-08-28,11,Dr. Ayesha Ahmed,Semi-Private,162148,No,Referred
+P0163,Fatima Chaudhry,18,Female,A-,Orthopedics,Fracture,2025-06-14,2025-06-15,1,Dr. Hamza Raza,Semi-Private,12412,Yes,Under Observation
+P0164,Noor Butt,53,Female,B-,General Medicine,Dengue,2025-10-21,2025-11-04,14,Dr. Mahnoor Malik,ICU,505568,No,Referred
+P0165,Usman Ahmed,46,Male,O+,ENT,Sinusitis,2025-08-18,2025-08-23,5,Dr. Usman Qureshi,General Ward,33335,Yes,Recovered
+P0166,Amna Hussain,56,Male,B-,Neurology,Epilepsy,2025-10-24,2025-10-25,1,Dr. Hira Chaudhry,Private,25528,No,Recovered
+P0167,Sana Iqbal,36,Female,B+,Neurology,Migraine,2025-07-29,2025-08-11,13,Dr. Ali Butt,Semi-Private,182915,Yes,Under Observation
+P0168,Maryam Ahmed,52,Male,B-,ENT,Tonsillitis,2025-08-09,2025-08-18,9,Dr. Ayesha Malik,General Ward,69687,No,Referred
+P0169,Usman Butt,60,Male,B-,Neurology,Epilepsy,2025-06-21,2025-06-23,2,Dr. Amna Butt,Private,28982,No,Recovered
+P0170,Bilal Ahmed,54,Female,A-,ENT,Tonsillitis,2025-01-14,2025-01-16,2,Dr. Noor Malik,ICU,72768,Yes,Recovered
+P0171,Zainab Chaudhry,42,Male,A+,ENT,Tonsillitis,2025-01-28,2025-02-05,8,Dr. Ayesha Butt,General Ward,57224,No,Improved
+P0172,Maryam Iqbal,23,Female,AB-,ENT,Tonsillitis,2025-08-08,2025-08-20,12,Dr. Hamza Raza,ICU,335472,Yes,Recovered
+P0173,Zainab Sheikh,9,Female,O+,Pediatrics,Fever,2025-03-12,2025-03-20,8,Dr. Saad Chaudhry,General Ward,61352,No,Improved
+P0174,Noor Iqbal,67,Female,A+,General Medicine,Typhoid,2025-11-26,2025-11-30,4,Dr. Noor Qureshi,Private,100464,No,Improved
+P0175,Ayesha Khan,81,Female,A-,Orthopedics,Arthritis,2025-04-02,2025-04-10,8,Dr. Sana Malik,General Ward,60464,No,Referred
+P0176,Sana Qureshi,84,Female,B-,Neurology,Migraine,2025-07-25,2025-08-01,7,Dr. Iqra Khan,Semi-Private,86441,Yes,Recovered
+P0177,Fatima Ahmed,68,Male,A-,Neurology,Stroke,2025-02-23,2025-02-27,4,Dr. Bilal Chaudhry,ICU,138528,No,Recovered
+P0178,Sana Khan,33,Female,O+,Neurology,Epilepsy,2025-05-15,2025-05-26,11,Dr. Bilal Khan,ICU,394900,Yes,Recovered
+P0179,Iqra Sheikh,61,Female,A-,General Medicine,Dengue,2025-05-30,2025-06-07,8,Dr. Bilal Ahmed,General Ward,86240,Yes,Referred
+P0180,Noor Malik,38,Female,B-,Cardiology,Coronary Artery Disease,2025-06-10,2025-06-15,5,Dr. Maryam Ahmed,Private,96336,No,Under Observation
+P0181,Fahad Malik,66,Female,AB+,ENT,Otitis,2025-03-18,2025-03-20,2,Dr. Talha Iqbal,Private,39998,No,Recovered
+P0182,Bilal Hussain,69,Female,A+,ENT,Sinusitis,2025-06-09,2025-06-11,2,Dr. Ahmed Malik,Semi-Private,31977,Yes,Recovered
+P0183,Fatima Malik,7,Male,O-,Pediatrics,Asthma,2025-05-13,2025-05-23,10,Dr. Maryam Malik,Semi-Private,160400,Yes,Recovered
+P0184,Omar Khan,34,Male,O+,General Medicine,Dengue,2025-06-15,2025-06-20,5,Dr. Ali Hussain,ICU,211900,Yes,Recovered
+P0185,Amna Raza,29,Female,O+,General Medicine,Dengue,2025-09-01,2025-09-08,7,Dr. Amna Ahmed,Private,144144,No,Recovered
+P0186,Ahmed Butt,37,Male,A-,ENT,Sinusitis,2025-05-29,2025-06-05,7,Dr. Iqra Malik,ICU,240492,No,Improved
+P0187,Ali Khan,78,Male,AB+,General Medicine,Diabetes,2025-01-01,2025-01-15,14,Dr. Amna Chaudhry,Semi-Private,203190,No,Recovered
+P0188,Iqra Butt,67,Female,A-,Cardiology,Coronary Artery Disease,2025-02-09,2025-02-20,11,Dr. Saad Iqbal,Private,235514,No,Improved
+P0189,Hamza Qureshi,24,Female,AB-,Cardiology,Coronary Artery Disease,2025-03-04,2025-03-18,14,Dr. Amna Iqbal,ICU,588280,No,Under Observation
+P0190,Hassan Raza,8,Female,AB+,Pediatrics,Gastroenteritis,2025-07-02,2025-07-06,4,Dr. Iqra Iqbal,General Ward,32376,No,Recovered
+P0191,Ahmed Ahmed,10,Female,AB-,Pediatrics,Gastroenteritis,2025-05-08,2025-05-14,6,Dr. Ayesha Qureshi,Private,126302,No,Recovered
+P0192,Mahnoor Khan,30,Female,A+,Cardiology,Hypertension,2025-11-24,2025-12-08,14,Dr. Noor Malik,Private,271118,Yes,Improved
+P0193,Fatima Malik,46,Male,O-,Neurology,Stroke,2025-03-01,2025-03-02,1,Dr. Sana Khan,ICU,29616,No,Recovered
+P0194,Sana Iqbal,72,Female,AB+,ENT,Sinusitis,2025-08-12,2025-08-24,12,Dr. Usman Khan,General Ward,118008,No,Under Observation
+P0195,Amna Khan,62,Male,B-,Neurology,Epilepsy,2025-01-17,2025-01-22,5,Dr. Ahmed Khan,Semi-Private,77472,Yes,Recovered
+P0196,Iqra Ahmed,12,Female,B+,Pediatrics,Asthma,2025-10-18,2025-10-29,11,Dr. Zainab Raza,General Ward,90222,No,Recovered
+P0197,Bilal Ahmed,26,Female,A+,Cardiology,Arrhythmia,2025-01-25,2025-02-05,11,Dr. Maryam Sheikh,General Ward,74954,No,Improved
+P0198,Ali Chaudhry,34,Female,A+,Cardiology,Hypertension,2025-06-08,2025-06-19,11,Dr. Noor Raza,General Ward,83094,No,Referred
+P0199,Amna Butt,21,Female,A+,Cardiology,Coronary Artery Disease,2025-04-16,2025-04-25,9,Dr. Ayesha Chaudhry,ICU,248832,Yes,Recovered
+P0200,Saad Sheikh,41,Female,B-,Cardiology,Hypertension,2025-08-05,2025-08-12,7,Dr. Fahad Hussain,ICU,289408,Yes,Recovered

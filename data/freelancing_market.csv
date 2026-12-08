@@ -1,0 +1,251 @@
+Freelancer_ID,Country,Platform,Category,Experience_Level,Hourly_Rate_USD,Jobs_Completed,Total_Earnings_USD,Rating,Job_Success_Pct,Client_Region,Project_Type,Repeat_Client_Pct
+FL0001,Egypt,Fiverr,Content Writing,Beginner,14.0,19,5171,3.9,95,Middle East,Hourly,67
+FL0002,Bangladesh,Upwork,Content Writing,Beginner,14.0,28,8203,4.5,73,North America,Fixed Price,70
+FL0003,Egypt,Freelancer,AI/ML Engineering,Expert,145.6,162,287897,4.4,81,North America,Hourly,73
+FL0004,Nigeria,PeoplePerHour,Web Development,Beginner,34.4,19,6135,4.7,83,Asia,Fixed Price,6
+FL0005,Philippines,Upwork,AI/ML Engineering,Intermediate,99.4,6,9410,4.6,72,Europe,Fixed Price,42
+FL0006,India,Upwork,Digital Marketing,Intermediate,33.5,9,7377,4.4,71,Middle East,Fixed Price,43
+FL0007,Nigeria,Toptal,Mobile App Development,Intermediate,67.8,63,53438,5.0,79,Australia,Hourly,67
+FL0008,Brazil,Toptal,Web Development,Expert,61.6,18,7301,4.2,80,Australia,Hourly,62
+FL0009,Pakistan,Upwork,Data Analysis,Beginner,16.9,13,2596,5.0,96,Europe,Hourly,24
+FL0010,Brazil,Fiverr,Digital Marketing,Intermediate,17.0,33,6081,4.0,86,North America,Hourly,47
+FL0011,Brazil,Fiverr,Video Editing,Intermediate,10.4,36,4998,5.0,92,Europe,Fixed Price,70
+FL0012,Bangladesh,Upwork,Content Writing,Intermediate,21.2,57,28003,4.2,81,Europe,Hourly,64
+FL0013,UK,Upwork,Video Editing,Beginner,20.1,29,9878,3.6,87,Middle East,Fixed Price,11
+FL0014,India,Freelancer,Graphic Design,Expert,33.2,36,17621,4.9,81,North America,Fixed Price,24
+FL0015,Bangladesh,Toptal,Content Writing,Intermediate,12.3,36,2458,4.8,74,Europe,Hourly,21
+FL0016,Philippines,Fiverr,Digital Marketing,Beginner,9.2,29,2421,3.8,100,Europe,Hourly,39
+FL0017,Egypt,Upwork,Data Analysis,Intermediate,40.1,6,4822,4.7,70,North America,Hourly,61
+FL0018,India,Freelancer,Graphic Design,Intermediate,29.5,69,21069,4.4,98,Asia,Hourly,74
+FL0019,UK,Upwork,Mobile App Development,Beginner,33.1,11,3802,4.4,76,Asia,Hourly,26
+FL0020,USA,Upwork,Web Development,Beginner,24.4,13,2863,4.0,73,North America,Fixed Price,11
+FL0021,UK,PeoplePerHour,Content Writing,Intermediate,9.4,30,2804,4.0,93,Middle East,Hourly,57
+FL0022,Ukraine,Freelancer,Content Writing,Expert,13.9,132,27327,4.4,86,Europe,Hourly,32
+FL0023,Ukraine,Fiverr,Mobile App Development,Beginner,14.5,21,2870,3.9,75,Middle East,Hourly,35
+FL0024,Egypt,Toptal,UI/UX Design,Intermediate,23.1,45,8072,4.4,91,Europe,Fixed Price,44
+FL0025,USA,Fiverr,Digital Marketing,Beginner,15.7,30,6359,4.3,85,Asia,Fixed Price,51
+FL0026,India,Fiverr,UI/UX Design,Intermediate,58.3,24,16708,4.0,97,North America,Fixed Price,65
+FL0027,Pakistan,PeoplePerHour,Mobile App Development,Beginner,20.3,5,546,4.1,70,Europe,Hourly,62
+FL0028,Philippines,Fiverr,AI/ML Engineering,Expert,135.1,48,159672,3.7,82,North America,Hourly,29
+FL0029,Pakistan,Upwork,Content Writing,Expert,12.1,96,28768,3.9,75,Middle East,Hourly,50
+FL0030,Brazil,Freelancer,Graphic Design,Beginner,23.4,4,1732,4.9,93,Australia,Hourly,18
+FL0031,UK,Fiverr,Mobile App Development,Beginner,14.6,8,2266,3.8,89,Middle East,Fixed Price,55
+FL0032,Bangladesh,Freelancer,AI/ML Engineering,Intermediate,55.9,84,62964,4.0,76,Europe,Hourly,36
+FL0033,Brazil,Freelancer,Graphic Design,Intermediate,17.3,30,12688,4.9,85,North America,Fixed Price,22
+FL0034,Brazil,Upwork,Content Writing,Beginner,6.3,21,1974,4.8,85,Australia,Fixed Price,33
+FL0035,Egypt,Fiverr,UI/UX Design,Beginner,12.5,22,5744,4.2,77,Australia,Fixed Price,53
+FL0036,Ukraine,Upwork,Video Editing,Beginner,17.7,4,1381,4.8,70,North America,Fixed Price,38
+FL0037,Bangladesh,Freelancer,Data Analysis,Intermediate,60.0,87,54900,4.3,83,North America,Hourly,25
+FL0038,Pakistan,Freelancer,Data Analysis,Beginner,11.4,20,4459,4.1,85,Asia,Fixed Price,48
+FL0039,Egypt,PeoplePerHour,Graphic Design,Beginner,16.9,23,8335,4.1,76,Australia,Hourly,6
+FL0040,Egypt,Toptal,Digital Marketing,Expert,61.6,72,105949,3.7,75,Australia,Fixed Price,47
+FL0041,USA,PeoplePerHour,Digital Marketing,Beginner,6.6,20,1601,4.1,91,North America,Hourly,64
+FL0042,India,Upwork,Video Editing,Expert,42.7,96,39860,4.0,85,Middle East,Fixed Price,39
+FL0043,UK,Fiverr,Web Development,Intermediate,53.5,42,32587,3.9,100,Europe,Fixed Price,70
+FL0044,Bangladesh,Fiverr,Graphic Design,Beginner,8.3,18,1498,3.9,97,Middle East,Fixed Price,52
+FL0045,UK,Fiverr,Digital Marketing,Intermediate,29.8,18,7866,4.1,94,North America,Hourly,40
+FL0046,Pakistan,Upwork,Content Writing,Beginner,5.6,29,1632,3.7,96,Europe,Hourly,20
+FL0047,India,Upwork,AI/ML Engineering,Beginner,27.0,20,8163,4.8,77,North America,Fixed Price,31
+FL0048,Ukraine,Fiverr,Mobile App Development,Beginner,38.2,14,13169,3.8,94,Europe,Fixed Price,57
+FL0049,India,Fiverr,Graphic Design,Intermediate,31.7,27,17248,4.6,96,Australia,Fixed Price,36
+FL0050,India,Upwork,Content Writing,Beginner,5.5,9,634,4.6,94,Australia,Hourly,40
+FL0051,USA,PeoplePerHour,Content Writing,Intermediate,15.5,90,29540,4.6,98,Australia,Hourly,54
+FL0052,Brazil,Fiverr,Web Development,Beginner,11.9,3,746,4.6,91,Europe,Fixed Price,67
+FL0053,Philippines,PeoplePerHour,Video Editing,Beginner,17.0,19,3776,3.7,80,Australia,Fixed Price,14
+FL0054,UK,Toptal,UI/UX Design,Intermediate,18.8,72,19689,4.1,98,Asia,Fixed Price,58
+FL0055,India,Toptal,Data Analysis,Intermediate,43.8,54,56686,3.9,96,North America,Fixed Price,56
+FL0056,Ukraine,Freelancer,Web Development,Beginner,13.9,27,7429,4.9,89,Australia,Hourly,11
+FL0057,Bangladesh,Fiverr,Data Analysis,Beginner,28.3,29,12945,4.0,86,Middle East,Fixed Price,10
+FL0058,Bangladesh,Fiverr,Digital Marketing,Intermediate,40.4,66,57398,3.7,70,Australia,Hourly,75
+FL0059,India,PeoplePerHour,Web Development,Beginner,19.1,23,3500,3.8,86,Asia,Hourly,14
+FL0060,Philippines,Fiverr,Virtual Assistant,Intermediate,12.6,81,24244,4.0,85,Asia,Hourly,24
+FL0061,UK,Upwork,Virtual Assistant,Beginner,6.5,8,1078,3.7,92,Australia,Fixed Price,21
+FL0062,USA,Toptal,Virtual Assistant,Beginner,6.3,10,634,4.6,95,Australia,Hourly,36
+FL0063,UK,Fiverr,Data Analysis,Beginner,21.2,13,5940,3.6,99,Australia,Hourly,31
+FL0064,USA,Upwork,Virtual Assistant,Intermediate,4.3,81,6955,3.8,92,Australia,Hourly,66
+FL0065,Nigeria,Toptal,Graphic Design,Beginner,14.8,24,5393,4.2,81,Asia,Hourly,25
+FL0066,Brazil,Upwork,Content Writing,Intermediate,14.7,30,2509,4.2,96,North America,Fixed Price,45
+FL0067,Bangladesh,PeoplePerHour,Digital Marketing,Beginner,24.1,15,5585,4.9,96,Europe,Hourly,48
+FL0068,Egypt,PeoplePerHour,Video Editing,Beginner,11.0,12,1785,4.4,90,Asia,Hourly,28
+FL0069,UK,Freelancer,UI/UX Design,Expert,42.3,144,69030,4.3,86,North America,Fixed Price,71
+FL0070,Egypt,Upwork,Digital Marketing,Intermediate,15.1,54,20273,4.9,76,Australia,Fixed Price,56
+FL0071,Nigeria,PeoplePerHour,UI/UX Design,Expert,35.2,180,78730,4.0,71,Middle East,Hourly,40
+FL0072,Brazil,Toptal,Content Writing,Expert,39.6,42,28405,4.6,97,North America,Fixed Price,70
+FL0073,Pakistan,Upwork,Mobile App Development,Beginner,25.8,11,5134,4.5,78,Asia,Hourly,37
+FL0074,India,Upwork,Data Analysis,Beginner,37.7,30,12468,4.3,75,Middle East,Fixed Price,68
+FL0075,India,PeoplePerHour,Data Analysis,Intermediate,53.1,69,83397,4.7,74,Middle East,Fixed Price,50
+FL0076,Pakistan,Toptal,Web Development,Intermediate,44.2,27,15429,4.0,70,Europe,Fixed Price,32
+FL0077,Egypt,Toptal,Graphic Design,Expert,32.7,120,20340,3.8,90,Asia,Fixed Price,50
+FL0078,UK,Freelancer,Digital Marketing,Expert,23.7,48,18753,3.9,89,Asia,Fixed Price,21
+FL0079,Bangladesh,Upwork,Video Editing,Beginner,13.6,21,5304,4.8,80,Asia,Fixed Price,27
+FL0080,India,Fiverr,Content Writing,Intermediate,28.5,69,28757,3.9,86,Asia,Hourly,61
+FL0081,Egypt,Upwork,Data Analysis,Beginner,36.7,3,872,4.9,78,North America,Fixed Price,68
+FL0082,Egypt,Toptal,Content Writing,Expert,43.7,126,90035,4.9,83,North America,Fixed Price,29
+FL0083,Nigeria,Fiverr,Mobile App Development,Intermediate,64.3,51,39108,3.7,85,Australia,Fixed Price,36
+FL0084,Philippines,Toptal,Web Development,Beginner,18.5,10,2692,4.5,97,Australia,Hourly,14
+FL0085,Egypt,PeoplePerHour,Digital Marketing,Intermediate,13.1,6,1381,4.3,73,Australia,Hourly,20
+FL0086,USA,PeoplePerHour,Virtual Assistant,Expert,7.7,156,16493,4.6,95,Asia,Hourly,24
+FL0087,Ukraine,PeoplePerHour,Mobile App Development,Intermediate,33.6,36,20977,4.4,92,Europe,Hourly,14
+FL0088,Nigeria,Toptal,Mobile App Development,Beginner,25.4,12,3867,4.9,74,North America,Hourly,26
+FL0089,Bangladesh,Upwork,Graphic Design,Beginner,23.9,17,7383,3.8,77,Asia,Fixed Price,18
+FL0090,Egypt,Toptal,Video Editing,Beginner,18.3,8,2092,5.0,95,Asia,Fixed Price,35
+FL0091,USA,Upwork,Data Analysis,Intermediate,31.3,69,44450,4.4,99,Middle East,Fixed Price,29
+FL0092,Egypt,Fiverr,AI/ML Engineering,Beginner,60.4,16,13565,4.0,70,North America,Hourly,47
+FL0093,UK,Toptal,Graphic Design,Intermediate,18.0,45,4311,4.6,87,Australia,Fixed Price,63
+FL0094,Brazil,Freelancer,Video Editing,Expert,23.3,6,2881,4.3,97,Europe,Fixed Price,8
+FL0095,Bangladesh,Freelancer,UI/UX Design,Expert,75.7,42,75166,4.8,83,Asia,Fixed Price,14
+FL0096,Bangladesh,Fiverr,Content Writing,Beginner,5.8,6,290,4.3,81,Middle East,Fixed Price,55
+FL0097,Brazil,Fiverr,AI/ML Engineering,Intermediate,49.9,15,4003,4.9,88,Middle East,Hourly,75
+FL0098,Brazil,Fiverr,AI/ML Engineering,Intermediate,64.9,84,114751,4.9,84,Australia,Hourly,12
+FL0099,Bangladesh,Toptal,Graphic Design,Expert,19.8,102,38181,4.3,70,North America,Fixed Price,22
+FL0100,Philippines,Upwork,Mobile App Development,Beginner,13.4,7,1701,3.7,100,North America,Hourly,37
+FL0101,Ukraine,Upwork,Data Analysis,Beginner,28.6,27,5242,4.0,84,Asia,Fixed Price,72
+FL0102,India,Freelancer,Data Analysis,Expert,51.3,156,119580,4.3,93,North America,Hourly,47
+FL0103,Egypt,Fiverr,Content Writing,Beginner,6.6,23,2896,4.6,89,Europe,Fixed Price,68
+FL0104,Philippines,Upwork,UI/UX Design,Intermediate,32.0,21,13110,4.0,81,North America,Fixed Price,24
+FL0105,Pakistan,Toptal,Mobile App Development,Intermediate,49.7,9,10193,3.7,86,North America,Hourly,36
+FL0106,Pakistan,Toptal,Digital Marketing,Intermediate,15.5,54,9778,4.5,76,North America,Fixed Price,49
+FL0107,Philippines,Toptal,AI/ML Engineering,Beginner,26.9,25,8433,4.8,83,Asia,Hourly,8
+FL0108,India,Fiverr,Digital Marketing,Intermediate,19.4,63,28598,4.4,88,North America,Hourly,60
+FL0109,Egypt,PeoplePerHour,Graphic Design,Intermediate,23.1,18,7201,3.8,99,Europe,Hourly,42
+FL0110,Egypt,Freelancer,Digital Marketing,Beginner,16.1,16,4058,4.8,89,Australia,Fixed Price,30
+FL0111,Egypt,PeoplePerHour,Video Editing,Intermediate,33.6,72,20451,4.3,74,Australia,Fixed Price,28
+FL0112,Egypt,Fiverr,Mobile App Development,Intermediate,47.6,81,46389,4.2,100,Europe,Fixed Price,17
+FL0113,UK,Fiverr,Web Development,Expert,42.4,132,59202,4.7,90,Asia,Fixed Price,48
+FL0114,Nigeria,Upwork,Video Editing,Intermediate,18.7,39,16167,4.6,92,Asia,Hourly,72
+FL0115,Bangladesh,PeoplePerHour,AI/ML Engineering,Expert,58.8,48,23419,4.9,96,Asia,Hourly,73
+FL0116,Egypt,Upwork,Data Analysis,Beginner,16.1,16,1308,4.0,100,Middle East,Hourly,24
+FL0117,Nigeria,Freelancer,Video Editing,Beginner,17.5,12,1134,4.3,99,Asia,Hourly,71
+FL0118,Egypt,Toptal,Web Development,Beginner,27.2,27,6324,4.8,75,Australia,Fixed Price,56
+FL0119,Philippines,PeoplePerHour,Data Analysis,Beginner,14.7,3,707,4.2,95,Europe,Hourly,32
+FL0120,Ukraine,Fiverr,Video Editing,Intermediate,19.3,51,7498,3.6,93,Asia,Fixed Price,6
+FL0121,Bangladesh,Upwork,Graphic Design,Expert,32.8,78,18073,4.5,76,Middle East,Hourly,25
+FL0122,India,PeoplePerHour,Web Development,Beginner,25.3,30,3861,3.9,71,Asia,Fixed Price,62
+FL0123,Egypt,Fiverr,Video Editing,Intermediate,16.1,54,18917,4.2,74,Middle East,Hourly,13
+FL0124,Egypt,Fiverr,UI/UX Design,Beginner,24.4,21,5234,4.7,75,Australia,Fixed Price,60
+FL0125,India,Toptal,Content Writing,Beginner,16.3,30,4884,4.2,80,Europe,Hourly,54
+FL0126,Ukraine,Toptal,Virtual Assistant,Intermediate,11.2,6,477,3.9,76,North America,Fixed Price,10
+FL0127,UK,PeoplePerHour,Content Writing,Intermediate,28.4,9,3456,4.3,90,Middle East,Fixed Price,31
+FL0128,Nigeria,Toptal,UI/UX Design,Expert,23.9,102,44068,3.7,95,Europe,Hourly,44
+FL0129,India,Freelancer,Mobile App Development,Intermediate,35.0,90,46649,4.5,91,Australia,Hourly,33
+FL0130,Nigeria,Freelancer,Data Analysis,Beginner,34.2,1,663,4.1,95,Asia,Fixed Price,18
+FL0131,India,Freelancer,Digital Marketing,Intermediate,44.1,36,30154,4.1,78,Australia,Fixed Price,70
+FL0132,Bangladesh,Toptal,Content Writing,Beginner,10.4,12,1415,4.9,91,Asia,Fixed Price,19
+FL0133,Pakistan,PeoplePerHour,Content Writing,Intermediate,21.8,84,9452,4.8,79,Asia,Hourly,31
+FL0134,Pakistan,Freelancer,Virtual Assistant,Intermediate,6.6,3,332,4.0,83,Middle East,Hourly,36
+FL0135,India,Upwork,Video Editing,Intermediate,27.8,63,40942,4.8,81,Australia,Fixed Price,59
+FL0136,UK,Upwork,Content Writing,Intermediate,29.5,3,1246,3.9,98,Australia,Hourly,29
+FL0137,Bangladesh,PeoplePerHour,Video Editing,Intermediate,18.5,15,1701,4.0,75,Australia,Hourly,75
+FL0138,Egypt,PeoplePerHour,Digital Marketing,Expert,37.4,114,31091,3.6,72,Middle East,Fixed Price,48
+FL0139,Pakistan,Freelancer,Virtual Assistant,Expert,8.7,132,23884,3.9,73,Australia,Hourly,35
+FL0140,India,Freelancer,UI/UX Design,Beginner,15.3,17,6269,4.1,82,Middle East,Hourly,71
+FL0141,Pakistan,Freelancer,AI/ML Engineering,Expert,133.4,42,48526,4.7,94,Middle East,Fixed Price,36
+FL0142,UK,Freelancer,Content Writing,Beginner,6.6,15,1760,3.8,97,North America,Hourly,58
+FL0143,USA,Freelancer,Digital Marketing,Beginner,19.4,23,2309,4.2,87,Europe,Hourly,5
+FL0144,Bangladesh,Fiverr,UI/UX Design,Intermediate,16.6,36,7052,4.6,99,Australia,Fixed Price,43
+FL0145,Philippines,Fiverr,Virtual Assistant,Intermediate,8.0,54,4027,4.6,86,North America,Hourly,61
+FL0146,Bangladesh,Toptal,Data Analysis,Intermediate,21.9,72,36639,4.3,82,Middle East,Fixed Price,69
+FL0147,Nigeria,Upwork,Web Development,Intermediate,29.6,36,18534,4.6,70,Middle East,Fixed Price,28
+FL0148,USA,Freelancer,Web Development,Beginner,25.2,13,8174,4.0,91,Asia,Fixed Price,23
+FL0149,Egypt,Upwork,Digital Marketing,Beginner,22.4,20,3233,4.7,97,Middle East,Fixed Price,22
+FL0150,Brazil,Toptal,Content Writing,Beginner,8.0,26,4568,3.6,94,North America,Hourly,58
+FL0151,India,Toptal,UI/UX Design,Intermediate,36.7,42,24480,4.8,99,Europe,Fixed Price,38
+FL0152,USA,Toptal,Mobile App Development,Intermediate,69.6,75,47806,4.0,90,Middle East,Fixed Price,70
+FL0153,Ukraine,Upwork,UI/UX Design,Intermediate,31.2,54,41319,4.7,84,Europe,Hourly,48
+FL0154,Nigeria,Upwork,Virtual Assistant,Expert,7.0,162,22740,4.4,82,Australia,Fixed Price,21
+FL0155,Philippines,Upwork,UI/UX Design,Expert,31.8,42,9985,4.6,91,Middle East,Hourly,72
+FL0156,Philippines,Fiverr,UI/UX Design,Beginner,26.1,13,2763,4.7,76,Australia,Hourly,14
+FL0157,Egypt,PeoplePerHour,Virtual Assistant,Intermediate,8.7,60,3801,4.5,90,Asia,Hourly,52
+FL0158,India,Toptal,Web Development,Intermediate,47.3,75,24528,3.7,71,Middle East,Hourly,10
+FL0159,Nigeria,Fiverr,Data Analysis,Intermediate,18.2,18,5485,4.7,95,Asia,Hourly,20
+FL0160,Ukraine,Fiverr,AI/ML Engineering,Expert,60.1,66,33462,4.8,86,Europe,Fixed Price,68
+FL0161,UK,Upwork,Virtual Assistant,Beginner,7.3,2,281,4.4,97,Europe,Fixed Price,42
+FL0162,USA,Upwork,Virtual Assistant,Intermediate,9.4,90,15424,3.8,89,Middle East,Fixed Price,65
+FL0163,Philippines,PeoplePerHour,Graphic Design,Intermediate,32.7,12,9592,4.3,74,Middle East,Fixed Price,63
+FL0164,Nigeria,Freelancer,Web Development,Intermediate,39.0,72,54262,4.5,92,Europe,Hourly,48
+FL0165,Pakistan,Toptal,Web Development,Intermediate,34.5,24,14308,4.2,95,Europe,Hourly,8
+FL0166,India,Toptal,Digital Marketing,Beginner,16.7,30,12048,4.0,95,North America,Fixed Price,75
+FL0167,Nigeria,Freelancer,Digital Marketing,Expert,20.7,108,42523,3.8,86,Australia,Fixed Price,18
+FL0168,Nigeria,Freelancer,Mobile App Development,Expert,46.9,174,193440,3.7,73,Middle East,Hourly,45
+FL0169,Philippines,Fiverr,Graphic Design,Intermediate,17.3,24,3394,4.9,77,Middle East,Fixed Price,39
+FL0170,Brazil,Freelancer,AI/ML Engineering,Expert,124.7,36,81404,4.5,75,Europe,Hourly,60
+FL0171,Egypt,Fiverr,UI/UX Design,Intermediate,17.8,78,27745,3.7,97,Australia,Hourly,15
+FL0172,Bangladesh,Freelancer,AI/ML Engineering,Expert,50.1,30,22228,4.5,93,Asia,Fixed Price,22
+FL0173,Ukraine,Freelancer,Data Analysis,Intermediate,57.6,45,51777,4.0,79,Europe,Fixed Price,61
+FL0174,India,PeoplePerHour,Data Analysis,Intermediate,63.2,57,38489,4.6,78,Europe,Hourly,29
+FL0175,UK,Freelancer,UI/UX Design,Intermediate,37.2,36,30092,4.9,83,Asia,Hourly,66
+FL0176,Brazil,PeoplePerHour,Graphic Design,Beginner,19.8,22,10075,4.9,73,Asia,Hourly,23
+FL0177,Egypt,PeoplePerHour,Mobile App Development,Expert,44.1,126,50430,4.7,76,North America,Hourly,68
+FL0178,Nigeria,PeoplePerHour,Content Writing,Expert,35.6,60,48159,4.4,80,Australia,Fixed Price,63
+FL0179,Ukraine,Freelancer,Graphic Design,Intermediate,12.3,84,6595,4.1,79,North America,Hourly,12
+FL0180,Egypt,Toptal,Digital Marketing,Beginner,12.8,12,1155,4.7,72,Australia,Hourly,42
+FL0181,Philippines,Fiverr,Content Writing,Expert,20.4,120,41611,4.1,81,Australia,Fixed Price,57
+FL0182,Nigeria,Freelancer,Content Writing,Intermediate,20.1,69,33926,3.9,89,Asia,Hourly,56
+FL0183,UK,Fiverr,UI/UX Design,Intermediate,36.2,57,49632,4.7,98,Europe,Fixed Price,29
+FL0184,Egypt,Toptal,Web Development,Intermediate,34.1,33,12867,3.9,99,Australia,Fixed Price,69
+FL0185,Ukraine,Upwork,AI/ML Engineering,Beginner,35.2,20,7581,4.0,74,North America,Hourly,70
+FL0186,UK,Upwork,Content Writing,Expert,42.6,60,32825,4.4,94,Europe,Hourly,60
+FL0187,Brazil,Freelancer,Digital Marketing,Expert,35.7,174,61909,4.9,88,Australia,Hourly,64
+FL0188,Pakistan,Freelancer,Virtual Assistant,Beginner,2.8,30,659,4.4,78,Asia,Fixed Price,31
+FL0189,Ukraine,PeoplePerHour,Mobile App Development,Expert,94.2,54,114093,4.4,71,Middle East,Hourly,42
+FL0190,Nigeria,PeoplePerHour,Video Editing,Beginner,16.3,17,2953,4.3,81,Australia,Hourly,44
+FL0191,India,Upwork,Content Writing,Beginner,13.4,14,1392,3.7,83,Australia,Hourly,45
+FL0192,Ukraine,Upwork,Content Writing,Intermediate,29.7,54,37239,4.3,93,Middle East,Hourly,40
+FL0193,USA,Upwork,Mobile App Development,Intermediate,45.3,72,64473,4.0,70,North America,Fixed Price,30
+FL0194,India,PeoplePerHour,Virtual Assistant,Expert,14.4,174,29863,4.6,93,North America,Hourly,53
+FL0195,Pakistan,Fiverr,Mobile App Development,Intermediate,42.0,72,60759,4.1,95,Europe,Fixed Price,65
+FL0196,USA,PeoplePerHour,Digital Marketing,Intermediate,36.1,81,63002,4.3,95,Asia,Hourly,58
+FL0197,Nigeria,Toptal,Video Editing,Intermediate,21.8,18,6755,3.7,100,Australia,Fixed Price,46
+FL0198,USA,Fiverr,Web Development,Intermediate,30.1,72,30884,4.5,96,Middle East,Hourly,27
+FL0199,Pakistan,Freelancer,Data Analysis,Beginner,19.4,29,13686,4.0,100,Europe,Fixed Price,35
+FL0200,UK,Fiverr,Graphic Design,Intermediate,28.1,9,3169,4.9,82,Europe,Hourly,58
+FL0201,India,Upwork,Digital Marketing,Intermediate,18.3,30,11954,4.6,75,Europe,Fixed Price,74
+FL0202,USA,Freelancer,Content Writing,Expert,31.6,114,37988,4.3,85,Asia,Fixed Price,58
+FL0203,UK,Freelancer,Content Writing,Intermediate,14.8,54,7863,4.8,81,Europe,Fixed Price,12
+FL0204,Bangladesh,Upwork,Digital Marketing,Intermediate,12.8,75,7242,3.8,76,Middle East,Fixed Price,50
+FL0205,Nigeria,Toptal,Mobile App Development,Expert,89.2,66,37446,4.8,94,Asia,Fixed Price,61
+FL0206,India,Toptal,Mobile App Development,Intermediate,38.0,6,2851,4.6,72,Asia,Fixed Price,12
+FL0207,UK,Fiverr,Data Analysis,Intermediate,21.7,39,17780,3.9,84,North America,Hourly,23
+FL0208,Pakistan,Toptal,Data Analysis,Beginner,10.4,11,2392,4.0,79,Australia,Hourly,53
+FL0209,Ukraine,Toptal,Graphic Design,Expert,40.6,174,140282,3.6,80,Middle East,Fixed Price,19
+FL0210,UK,Fiverr,Graphic Design,Intermediate,14.8,36,5941,4.4,91,Middle East,Hourly,67
+FL0211,India,Fiverr,Content Writing,Intermediate,9.6,69,13084,4.4,90,Australia,Hourly,6
+FL0212,Philippines,Upwork,AI/ML Engineering,Intermediate,38.7,15,9390,3.7,86,Middle East,Hourly,38
+FL0213,USA,PeoplePerHour,Video Editing,Beginner,18.5,2,725,3.9,72,Europe,Hourly,11
+FL0214,Nigeria,Freelancer,AI/ML Engineering,Intermediate,95.6,51,94297,4.0,80,Middle East,Hourly,11
+FL0215,UK,PeoplePerHour,Data Analysis,Intermediate,28.5,75,28263,4.0,74,North America,Hourly,25
+FL0216,Bangladesh,Toptal,Virtual Assistant,Intermediate,14.2,75,17431,4.4,90,North America,Hourly,75
+FL0217,USA,Freelancer,Data Analysis,Expert,81.1,54,105191,4.6,79,Australia,Hourly,15
+FL0218,Brazil,PeoplePerHour,Digital Marketing,Expert,44.5,174,148631,3.9,75,Asia,Fixed Price,40
+FL0219,Philippines,Upwork,Digital Marketing,Intermediate,33.2,57,9904,5.0,88,Middle East,Hourly,68
+FL0220,USA,Freelancer,Mobile App Development,Intermediate,57.2,24,6917,4.3,71,Europe,Fixed Price,72
+FL0221,Brazil,Freelancer,Mobile App Development,Intermediate,22.5,33,11691,4.1,80,Middle East,Fixed Price,7
+FL0222,Philippines,Toptal,UI/UX Design,Beginner,20.1,6,2415,4.3,71,North America,Hourly,35
+FL0223,Brazil,Fiverr,Mobile App Development,Expert,70.8,24,26977,4.0,92,Europe,Fixed Price,60
+FL0224,USA,Freelancer,Virtual Assistant,Intermediate,13.0,48,8166,4.3,84,Asia,Hourly,43
+FL0225,Pakistan,Upwork,Content Writing,Intermediate,21.8,42,19885,4.5,88,Asia,Hourly,55
+FL0226,Egypt,Upwork,Web Development,Intermediate,24.4,21,2605,4.1,97,Middle East,Fixed Price,32
+FL0227,India,Fiverr,Digital Marketing,Beginner,20.2,18,3582,3.7,74,Australia,Fixed Price,54
+FL0228,USA,PeoplePerHour,Mobile App Development,Beginner,31.7,29,11759,4.5,74,Middle East,Hourly,39
+FL0229,Pakistan,Toptal,Digital Marketing,Beginner,17.1,7,2052,3.7,76,Australia,Fixed Price,64
+FL0230,Brazil,Freelancer,Virtual Assistant,Beginner,5.4,5,521,5.0,76,North America,Hourly,31
+FL0231,Brazil,Upwork,Content Writing,Intermediate,9.8,69,11087,4.6,73,Australia,Hourly,52
+FL0232,Bangladesh,Upwork,UI/UX Design,Expert,45.6,144,45800,4.3,80,Europe,Fixed Price,33
+FL0233,Brazil,Upwork,Content Writing,Intermediate,17.3,69,29653,4.1,87,Australia,Fixed Price,16
+FL0234,Philippines,Upwork,Graphic Design,Expert,20.1,126,13773,3.7,81,Australia,Hourly,32
+FL0235,Ukraine,PeoplePerHour,Graphic Design,Beginner,21.4,10,3002,4.2,77,North America,Fixed Price,32
+FL0236,UK,Upwork,Digital Marketing,Intermediate,12.8,69,20671,4.6,82,Middle East,Hourly,37
+FL0237,Pakistan,PeoplePerHour,AI/ML Engineering,Intermediate,45.4,87,91049,4.6,72,Australia,Fixed Price,53
+FL0238,Brazil,Upwork,AI/ML Engineering,Beginner,20.7,8,2292,5.0,85,North America,Hourly,72
+FL0239,Pakistan,Upwork,Graphic Design,Beginner,23.2,17,7230,4.6,88,Australia,Fixed Price,21
+FL0240,Egypt,PeoplePerHour,Web Development,Intermediate,16.9,66,11771,4.7,80,Australia,Hourly,23
+FL0241,Egypt,Freelancer,AI/ML Engineering,Beginner,51.5,14,12530,3.7,83,Asia,Fixed Price,18
+FL0242,Pakistan,Upwork,Content Writing,Expert,42.1,24,21810,4.7,78,Asia,Hourly,24
+FL0243,Ukraine,Upwork,Video Editing,Intermediate,25.0,33,18113,3.7,79,Asia,Fixed Price,45
+FL0244,Pakistan,Fiverr,AI/ML Engineering,Expert,85.8,144,246047,4.4,96,Australia,Hourly,55
+FL0245,UK,PeoplePerHour,Mobile App Development,Expert,61.9,66,66082,3.6,98,Europe,Hourly,53
+FL0246,Bangladesh,Freelancer,Content Writing,Intermediate,16.1,6,2072,4.8,81,Europe,Fixed Price,43
+FL0247,Brazil,Toptal,AI/ML Engineering,Beginner,46.3,27,15703,4.7,79,Europe,Hourly,5
+FL0248,USA,PeoplePerHour,UI/UX Design,Intermediate,51.1,69,77873,3.8,71,Middle East,Fixed Price,10
+FL0249,Bangladesh,Upwork,Data Analysis,Intermediate,52.1,15,17352,4.6,79,Europe,Fixed Price,43
+FL0250,Philippines,PeoplePerHour,AI/ML Engineering,Beginner,34.7,1,205,4.5,79,North America,Fixed Price,27
